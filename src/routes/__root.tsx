@@ -9,7 +9,7 @@ const THEME_INIT_SCRIPT = `(function(){try{var stored=window.localStorage.getIte
 
 function RootDocument() {
   return (
-    <html lang="en" suppressHydrationWarning className="min-h-full">
+    <html lang="zh-Hant-TW" suppressHydrationWarning className="min-h-full">
       <head>
         <script async src="https://www.googletagmanager.com/gtag/js?id=G-G7315CH7QM" />
         <script
