@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from '@tanstack/react-router'
 import { useState } from 'react'
 import { BookingModal } from '#/components/BookingModal'
-import { Map, GraduationCap, Heart, Star, Sparkles, Layout } from 'lucide-react'
+import { Map, GraduationCap, Heart, Sparkles, Layout } from 'lucide-react'
 
 export const Route = createFileRoute('/')({ component: Home })
 
@@ -188,22 +188,27 @@ function Home() {
       <section className="page-wrap px-4 py-16 text-center">
         <h2 className="font-serif text-2xl font-bold text-ink">服務項目</h2>
         <span className="mx-auto mt-2 mb-10 block h-0.5 w-10 rounded-full bg-gold" />
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {[
             {
               icon: <Layout className="w-8 h-8 text-gold" />,
-              title: '核心服務套餐',
-              desc: '申請 De Anza、簽證辦理、機場接機、住宿安排，及入美 3 個月全方位生活支援。',
+              title: '方案1｜出國前＋落地',
+              desc: 'De Anza 申請、F-1 簽證、Homestay 與接機，加上第一學期每兩週一次一對一諮詢。',
             },
             {
-              icon: <Star className="w-8 h-8 text-gold" />,
-              title: '延伸月費方案',
-              desc: '3 個月後仍需支援？每月方案包含每週 check-in、採購陪同及緊急聯絡人服務。',
+              icon: <Map className="w-8 h-8 text-gold" />,
+              title: '方案2｜在校轉學規劃',
+              desc: '社區大學 2 年：追蹤 GPA 與可轉學分、選校與主修策略、TAG 評估、每月一對一諮詢。',
+            },
+            {
+              icon: <GraduationCap className="w-8 h-8 text-gold" />,
+              title: '方案3｜轉學申請季',
+              desc: '確認選校與主修、整理經歷、PIQ（4 篇）多輪修改、送件前檢查與錄取分析。',
             },
             {
               icon: <Sparkles className="w-8 h-8 text-gold" />,
-              title: '加購服務',
-              desc: '買車協助、駕照訓練、轉學申請指導、校外租房協助，依需求量身安排。',
+              title: '一條龍服務',
+              desc: '從出國前、在校 2 年轉學規劃，一路陪到轉學申請季。每個階段都是獨立方案，可單選或全程陪伴。',
             },
           ].map(({ icon, title, desc }) => (
             <div key={title} className="rounded-2xl bg-white p-8 shadow-sm text-left flex flex-col">
