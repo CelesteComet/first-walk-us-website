@@ -44,8 +44,8 @@ const plan3 = [
 
 const journey = [
   { id: 'stage-1', num: '01', title: '出國前＋落地', when: '簽約起至抵美後第一學期', plans: '方案1' },
-  { id: 'stage-2', num: '02', title: '在校轉學規劃', when: '約 2 年', plans: '方案2' },
-  { id: 'stage-3', num: '03', title: '轉學申請季', when: '約 3 個月', plans: '方案3' },
+  { id: 'stage-2', num: '02', title: '在校轉學規劃', when: '約 1.5 年', plans: '方案2' },
+  { id: 'stage-3', num: '03', title: '轉學申請', when: '約 3 個月', plans: '方案3' },
 ]
 
 function Bullets({ items, dark = false, cols = 1 }: { items: string[]; dark?: boolean; cols?: 1 | 2 }) {
@@ -182,7 +182,7 @@ function Services() {
       >
         <div className="rounded-[2rem] border border-black/5 bg-white p-8 shadow-sm sm:p-12">
           <p className="mb-8 inline-flex items-center gap-2 rounded-full bg-gold/10 text-ink px-5 py-2 text-base font-bold md:text-lg">
-              <span className="text-gold">服務時間</span>約 2 年（第二學期起至轉學申請季前）
+              <span className="text-gold">服務時間</span>約 1.5 年（第二學期起至轉學申請前）
             </p>
           <Bullets items={stage2} cols={2} />
           <AskPrice plan="方案2" />
@@ -193,7 +193,7 @@ function Services() {
       <Stage
         id="stage-3"
         num="03"
-        title="轉學申請季"
+        title="轉學申請"
         desc="申請前的最後幾個月最關鍵：選校、PIQ、送件，一步一步陪你完成。"
       >
         <div className="rounded-[2rem] border border-black/5 bg-white p-8 shadow-sm sm:p-12">
